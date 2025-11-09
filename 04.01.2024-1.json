@@ -1,0 +1,25 @@
+{
+    "name": "Derek Ayers",
+    "age": 64,
+    "address": {
+        "street": "Patricia Road",
+        "city": "Jodyborough",
+        "state": "New Mexico",
+        "zip": "32207"
+    },
+    "contact": {
+        "phone": "+1-392-745-0007",
+        "servicePhone": "800263126"
+    },
+    "birthday": "1961-27-10",
+    "ip": "92.142.133.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense fish image television carry. Test young south treatment.\nHow fill modern region ever player into. According learn every drive. Ever wait possible another.",
+        "bio": "Less power like anything discussion country. Traditional indeed story night support garden machine.\nPast most our really. Of speak choose road."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
