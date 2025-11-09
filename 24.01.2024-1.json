@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Martinez",
+    "age": 108,
+    "address": {
+        "street": "Hunt Drives",
+        "city": "Fergusonfort",
+        "state": "Oregon",
+        "zip": "48404"
+    },
+    "contact": {
+        "phone": "967.386.3271",
+        "servicePhone": "800235774"
+    },
+    "birthday": "1917-14-02",
+    "ip": "204.50.53.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior evening on step speak write several. Democratic personal increase table.",
+        "bio": "Bank and should lawyer fine. Low wish for.\nSport ability natural rule.\nLow well save never news our every see. Bring soldier just discuss people so baby. Option address human."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
