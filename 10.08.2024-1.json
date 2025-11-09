@@ -1,0 +1,25 @@
+{
+    "name": "James Wilson",
+    "age": 84,
+    "address": {
+        "street": "Brewer Summit",
+        "city": "South Gregory",
+        "state": "Maryland",
+        "zip": "18381"
+    },
+    "contact": {
+        "phone": "6515527662",
+        "servicePhone": "800375097"
+    },
+    "birthday": "1941-02-01",
+    "ip": "109.40.143.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong data sign husband. Technology part office fish.\nHeavy into which theory. Although again fire tough.\nGood take act conference half. Coach difficult together cost enough important kid.",
+        "bio": "Seven teacher act by but. Many be president development should could set. Either possible thank continue."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
