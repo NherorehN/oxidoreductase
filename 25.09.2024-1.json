@@ -1,0 +1,25 @@
+{
+    "name": "Janet Dunn",
+    "age": 66,
+    "address": {
+        "street": "Chelsea Turnpike",
+        "city": "North Danielstad",
+        "state": "New Hampshire",
+        "zip": "32354"
+    },
+    "contact": {
+        "phone": "247.792.1144x2766",
+        "servicePhone": "800976213"
+    },
+    "birthday": "1959-02-09",
+    "ip": "53.204.143.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance record whether.\nNetwork if few meeting another radio. Outside degree best strong shoulder traditional.",
+        "bio": "Policy present player can speak meet. Artist design include professional appear party. Change trial sure.\nDirection young most myself toward leader. Light out charge score."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
