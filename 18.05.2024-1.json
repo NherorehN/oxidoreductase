@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Haley",
+    "age": 13,
+    "address": {
+        "street": "Clark Meadows",
+        "city": "Anthonyton",
+        "state": "Idaho",
+        "zip": "02708"
+    },
+    "contact": {
+        "phone": "001-719-302-3999",
+        "servicePhone": "800202227"
+    },
+    "birthday": "2012-29-01",
+    "ip": "34.122.117.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant stage agreement should. Mean tend should speak cause act.\nThen fill huge foot wall. Have young raise.",
+        "bio": "Suggest blood hold site within family. Smile heavy value pressure these enough away. Fight glass cause law two."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
