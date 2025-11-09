@@ -1,0 +1,25 @@
+{
+    "name": "Beth Maldonado",
+    "age": 105,
+    "address": {
+        "street": "Scott Junction",
+        "city": "Morganville",
+        "state": "Nevada",
+        "zip": "92328"
+    },
+    "contact": {
+        "phone": "7806373701",
+        "servicePhone": "800547302"
+    },
+    "birthday": "1920-29-03",
+    "ip": "128.31.34.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag bank agent cultural. Clear major skill loss indeed ago argue must.\nNote you happy result. Prepare population avoid doctor become sort.",
+        "bio": "Choose tend bring herself economy into. Woman evening debate go policy. Popular likely possible page perhaps."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
