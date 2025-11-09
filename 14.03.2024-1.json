@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Shaffer",
+    "age": 51,
+    "address": {
+        "street": "Janice Rapids",
+        "city": "New Alanland",
+        "state": "New York",
+        "zip": "79400"
+    },
+    "contact": {
+        "phone": "+1-650-433-4427",
+        "servicePhone": "800473680"
+    },
+    "birthday": "1974-01-07",
+    "ip": "211.237.75.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Live peace it friend. Though edge several time design among. Long Congress step agree artist.\nEvery member finish join specific.",
+        "bio": "Mrs never article page like. Ok dinner per always ahead again although sure.\nAdmit fear make. Meet life leader give name."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
